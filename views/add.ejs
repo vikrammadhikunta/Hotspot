@@ -1,0 +1,99 @@
+<% layout("/Layouts/boilerplate") %>
+
+<body>
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Create a New Listing</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6 col-12">
+                <form action="/listings" enctype="multipart/form-data" method="post" novalidate class="needs-validation">
+                    <!-- Title Field -->
+                    <div class="mb-3">
+                        <label for="title" class="form-label">Title</label>
+                        <input 
+                            class="form-control" 
+                            type="text" 
+                            name="title" 
+                            id="title" 
+                            placeholder="Enter your title" 
+                            required>
+                        <div class="valid-feedback">Looks good</div>
+                        <div class="invalid-feedback">Please provide a valid title.</div>
+                    </div>
+
+                    <!-- Description Field -->
+                    <div class="mb-3">
+                        <label for="description" class="form-label">Description</label>
+                        <textarea 
+                            class="form-control" 
+                            name="description" 
+                            id="description" 
+                            placeholder="Enter your description" 
+                            required></textarea>
+                        <div class="valid-feedback">Looks good</div>
+                        <div class="invalid-feedback">Please provide a valid description.</div>
+                    </div>
+
+                    <!-- Image Upload Field -->
+                    <div class="mb-3">
+                        <label for="image" class="form-label">Image</label>
+                        <input 
+                            class="form-control" 
+                            type="file" 
+                            id="image" 
+                            name="image" 
+                            accept="image/*">
+                        <div class="valid-feedback">Looks good</div>
+                        <div class="invalid-feedback">Please upload a valid image.</div>
+                    </div>
+
+                    <!-- Price Field -->
+                    <div class="mb-3">
+                        <label for="price" class="form-label">Price</label>
+                        <input 
+                            class="form-control" 
+                            type="number" 
+                            id="price" 
+                            name="price" 
+                            placeholder="Enter your price" 
+                            required>
+                        <div class="valid-feedback">Looks good</div>
+                        <div class="invalid-feedback">Please provide a valid price.</div>
+                    </div>
+
+                    <!-- Country Field -->
+                    <div class="mb-3">
+                        <label for="country" class="form-label">Country</label>
+                        <input 
+                            class="form-control" 
+                            type="text" 
+                            id="country" 
+                            name="country" 
+                            placeholder="Enter country" 
+                            required>
+                        <div class="valid-feedback">Looks good</div>
+                        <div class="invalid-feedback">Please provide a valid country.</div>
+                    </div>
+
+                    <!-- Location Field -->
+                    <div class="mb-3">
+                        <label for="location" class="form-label">Location</label>
+                        <input 
+                            class="form-control" 
+                            type="text" 
+                            id="location" 
+                            name="location" 
+                            placeholder="Enter location" 
+                            required>
+                        <div class="valid-feedback">Looks good</div>
+                        <div class="invalid-feedback">Please provide a valid location.</div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
